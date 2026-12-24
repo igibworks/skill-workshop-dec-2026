@@ -5,6 +5,11 @@ Thursday, 24 December 2026
 ## Link for getENRICH (CLI): https://github.com/BioinformaticsOnLine/getENRICH
 ## Link for getENRICH (GUI): https://getenrich.igib.res.in/
 
+# Set conda env:
+```bash
+conda env create -f install_getENRICH_dependence.yml
+```
+
 # Processing eggNOG-mapper Annotation Files
 
 This workflow extracts and filters the required information from an eggNOG-mapper annotation file (`emapper.annotations.txt`).

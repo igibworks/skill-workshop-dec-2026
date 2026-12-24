@@ -8,8 +8,8 @@ Thursday, 24 December 2026
 # Set conda env:
 ```bash
 conda env create -f install_getENRICH_dependence.yml
-conda activate environment_name
-conda env update -f environment.yml --prune
+conda activate getenrich
+conda env update -f install_getENRICH_dependence.yml --prune
 ```
 
 # Processing eggNOG-mapper Annotation Files

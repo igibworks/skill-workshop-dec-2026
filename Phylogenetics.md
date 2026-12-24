@@ -152,21 +152,10 @@ mafft \
     sequences.fasta > alignment/aligned_mafft.fasta
 ```
 ```
-# For high accuracy (small datasets <20 sequences)
-mafft \
-    --localpair \
-    --maxiterate 1000 \
-    --thread 4 \
-    sequences.fasta > alignment/aligned_mafft.fasta
-```
-```
 # Flag explanations:
 # --auto           : Automatically choose strategy based on dataset size
 # --thread         : CPU threads
 # --reorder        : Output sequences in aligned order (not input order)
-# --retree 2       : Fast guide tree (FFT-NS-2 strategy)
-# --localpair      : L-INS-i strategy — highest accuracy
-# --maxiterate     : Number of iterative refinements (1000 = thorough)
 ```
 
 ---
